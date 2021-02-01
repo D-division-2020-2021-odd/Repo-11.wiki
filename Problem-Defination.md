@@ -4,11 +4,9 @@
 ***
 |SI.NO|Observation from surveys|Requirements|
 |-----|------------------------|------------|
-|1.|--------|-----------------|
-|2.|--------|-----------------|3
-|3.|--------|-----------------|
-|4.|--------|-----------------|
-|5.|--------|-----------------|
+|1.|Cost|Should not exclude Rs 5000|
+|2.|Weight of Machine|It should be easy to carry and transportable|
+|3.|Materials|Materials used to be build must be light weight|
 
 # 1.3 Identifying Clint's Objectives
 ***
@@ -18,8 +16,7 @@ Step 1:Prepare a list of design objectives
 ***
 |SI.NO|Objectives|
 |-----|---------|
-|01|Machine should be Semi-automaic.|
+|01|Machine should be automatic.|
 |02|Machine should be portable.|
-|03|Machine should be hygienic.|
-|04|Machine should be User-friendly|
+|03|Machine should be User-friendly|
 
