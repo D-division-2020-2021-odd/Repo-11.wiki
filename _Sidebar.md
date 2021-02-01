@@ -14,3 +14,4 @@ Table 1: List of all identified functions
 |8|Manually cut the tape|
 
 ## 2.2 Function Tree
+[https://github.com/D-division-2020-2021-odd/Repo-11/blob/main/2021-02-01%20(2).png](Function tree)
