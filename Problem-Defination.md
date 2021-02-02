@@ -44,3 +44,16 @@ Step 1:Prepare a list of design objectives
 |02|Machine should be portable.|
 |03|Machine should be User-friendly|
 
+### Problem definition version 1.1:-
+Design a automatic taping machine, which is able to regulate the size of the tape accurately and should be portable and user friendly.
+
+## 1.4 Identify Constraints
+Step1: Prepare a list of design constraints
+
+|Sl.no|Constraints|
+|----|-------------|
+|01|Dimensions should not exceed 10cubic meter|
+|02|Should regulate the size of the tape|
+|03|Cost of the machine should be within Rs-5000|
+|04|It should be made up of non-toxic material|
+
