@@ -1,4 +1,4 @@
-# 1.Problem Defination
+# 1.Problem Definition
 
 ## Need statement:
 ***
@@ -20,8 +20,8 @@ office stationary tools. They wish to automate stapling,punching and gumming,etc
 |7.|Do Machine should involve double tapped one?|Yes, it should|Function|
 |8.|What should be the maximum weight of Machine?|6kg-8kg|Constraint|
 |9.|Do machine need to identify the number of times tape disposed?|Yes|Function|
-|10.|What other features are expected?|It should sense the tape and should have a indicator to signal process completion|Completion|Function|
- 
+|10.|What other features are expected?|It should sense the tape and should have a indicator to signal process completion|Function |
+    
 # 1.2 Basic Survey and requirements 
 
                         Table 2: observation from literature survey
@@ -57,3 +57,18 @@ Step1: Prepare a list of design constraints
 |03|Cost of the machine should be within Rs-5000|
 |04|It should be made up of non-toxic material|
 
+### Problem definition 1.2:-
+Design a automatic taping machine which is able to regulate the size of the tape accurately and should be portable and user friendly. Machine should not exceed the volume of 10cubic meter, cost must be less than Rs-5000, should regulate the size of the tapes.
+
+## 1.5 Establish Functions
+
+Step1 : Prepare a list of design functions
+ 
+|Sl.No|Functions|
+|-----|---------|
+|01|Should involve double taped ones|
+|02|Need to identify the number of times tape was disposed|
+|03|It should sense the tape and should have a indicator to signal process completion|
+
+### Problem definition version 1.3:-
+Design a automatic taping machine which is able to regulate the size of the tape accurately and should be portable and user friendly. Machine should not exceed the volume of 10cubic meter, cost must be less than Rs-5000, should regulate the size of the tapes. Machine should involve the double taped ones, must identify the number of times tapes was disposed and it should sense the tape and should have a indicator to signal the process completion.
