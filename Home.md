@@ -9,7 +9,7 @@ office stationary tools. They wish to automate stapling,punching and gumming,etc
 
                     Table 1: Question and answers
 ***
-|SI.NO|Questions|Answer|Objective/Function/Constraint|
+| SI.NO|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|--------|
 |1.|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
 |2.|Machine should be fixed or portable?|The Machine should be portable|Objective|
